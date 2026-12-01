@@ -1,15 +1,15 @@
 slajdy:
-  - typ: uvod
-    nazev: Úvod – BŮŮŮH
+  - nazev: Úvod – BŮŮŮH
     nadtitulek: manifest
     slovo: BŮŮŮH
     podnadpis: je dobrý, my jsme normální
     fotka: assets/fotky/hero.webp
     popis_fotky: Dívka stojí na pastvině vedle skotského náhorního skotu.
-  - typ: odstavec
-    nazev: Kdo jsme
+    typ: uvod
+  - nazev: Kdo jsme
     nadtitulek: Kdo jsme?
-    text: Jsme lidi. Vaši kamarádi, kolegové a sousedi. Rodina křesťanů z Nového
+    text: >-
+      Jsme lidi. Vaši kamarádi, kolegové a sousedi. Rodina křesťanů z Nového
       Jičína. Řemeslníci. Umělci. Doktoři. Designéři a tesaři. Ani jeden
       profesionálně svatý. Ale na vlastní kůži jsme poznali, že Bůh je lepší,
       než jsme se báli. Proto děláme, co umíme, ať to ochutná i naše okolí.
@@ -17,19 +17,19 @@ slajdy:
       - odkaz: 1. Janova 4,19
         text: My milujeme, neboť on první miloval nás.
         url: https://www.bible.com/bible/15/1JN.4.19.B21
-  - typ: fotka
-    nazev: Manifest – PROČ?
+    typ: odstavec
+  - nazev: Manifest – PROČ?
     nadtitulek: manifest
     slovo: proč?
     bez_zavorek: true
     fotka: assets/fotky/proc.webp
     popis_fotky: Skotský náhorní skot zblízka v podvečerním světle, v tlamě stébla trávy.
-  - typ: predmluva
-    nazev: Předmluva
+    typ: fotka
+  - nazev: Předmluva
     nadtitulek: Proč kráva?
     kapitoly:
       - tagline: Dobrá zpráva
-        nadpis: Češi nejsou ovce. Potřebují církev jako kráva.
+        nadpis: Češi nejsou ovce. Možná potřebují církev jako kráva.
         text: >-
           Ptali jsme se, jak můžeme proříznout českou náboženskou šeď. Nabídnout
           čerstvý pohled na Krista, který bourá zeď předsudků a nedůvěry. Pak
@@ -41,8 +41,9 @@ slajdy:
           mrknutí oka nás teleportuje do přítomnosti.
         verse:
           - odkaz: Izaiáš 43,18–19
-            text: Nevzpomínejte na věci minulé, o starých neuvažujte! Hle, já činím novou
-              věc, a klíčí právě teď – vy to nevíte?
+            text: >-
+              Nevzpomínejte na věci minulé, o starých neuvažujte! Hle, já činím
+              novou věc, a klíčí právě teď – vy to nevíte?
             url: https://www.bible.com/bible/15/ISA.43.18-19.B21
       - nadpis: Minulost je past. Přítomnost je pastva.
         text: >-
@@ -59,6 +60,7 @@ slajdy:
           naše město. Fandíme všemu, co v něm Bůh dělá. Přidáváme se, ať to s
           námi roste. Tam, kde pracujeme a platíme nájem. Dáváme srdce, čas a
           neředěný zájem.
+        verse: []
       - nadpis: Lásko, to je Kravařsko!
         text: >-
           Kráva je tu domácí. Patří do krajiny stejně jako tráva. Přežvýká
@@ -79,3 +81,4 @@ slajdy:
             text: Všichni lidé ať znají vaši vlídnost. Pán je blízko.
             url: https://www.bible.com/bible/15/PHP.4.5.B21
     otazka: Co to znamená?
+    typ: predmluva
